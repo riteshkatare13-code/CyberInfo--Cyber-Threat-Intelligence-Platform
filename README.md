@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CyberInfo — Security Operations Platform
 
 A dark-themed, production-ready security operations dashboard for threat correlation, incident management, and AI-assisted remediation recommendations.
@@ -80,3 +81,16 @@ The app seeds its in-memory store from the JSON files in `src/data/`. Server fun
 - **Status updates and reassignments** directly from the detail panel.
 - **Notifications center** with unread/read states and mark-all-read.
 - **Reports and Settings** pages for future extensibility.
+=======
+# 🛡️ CyberInfo
+
+### 🔐 Turning Cyber Incidents into Actionable Threat Intelligence
+
+✨ AI-Powered Analysis  
+📚 Centralized Incident Repository  
+🎯 MITRE ATT&CK Mapping  
+🤖 NLP-Based Threat Extraction  
+🔍 Similar Incident Correlation  
+⚡ Intelligent Risk Scoring  
+🛡️ Automated Mitigation Recommendations
+>>>>>>> f81de34d4f13cbae039d1d75ed8426d6a31d9213
