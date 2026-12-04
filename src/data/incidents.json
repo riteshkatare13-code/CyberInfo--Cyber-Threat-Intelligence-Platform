@@ -1,0 +1,303 @@
+[
+  {
+    "id": "INC-2026-0001",
+    "title": "Active Exploitation: Check Point SmartConsole Improper Authentication Vulnerability",
+    "category": "Exploitation",
+    "system": "SmartConsole",
+    "description": "CISA KEV Alert: Active exploitation observed for CVE-2026-16232 in Check Point SmartConsole. Check Point SmartConsole contains an improper authentication vulnerability which could allow an unauthenticated remote attacker to obtain an application login token and use it to authenticate with full administrative privileges.. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "iocs": [
+      {
+        "type": "cve",
+        "value": "CVE-2026-16232"
+      }
+    ],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1566.002",
+        "name": "Spearphishing link"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid accounts"
+      }
+    ],
+    "risk_score": 24,
+    "severity": "Critical",
+    "status": "Open",
+    "reported_by": "CISA KEV Integration",
+    "created_at": "2026-07-24T06:09:01.624Z",
+    "recommendations": [
+      "CISA Directive: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (Due: 2026-07-25)",
+      {
+        "technique": "T1566.002",
+        "description": "Block the reported link/domain and related infrastructure at the mail gateway or web proxy."
+      },
+      {
+        "technique": "T1078",
+        "description": "Force a credential reset for affected accounts and review recent sign-in activity for anomalies."
+      },
+      {
+        "technique": "GENERAL",
+        "description": "Document findings and notify affected users once contained."
+      }
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-07-24T06:09:01.624Z",
+        "action": "Incident Created via CISA KEV Sync",
+        "actor": "System",
+        "details": "Auto-generated from CISA KEV Catalog update for CVE-2026-16232"
+      }
+    ]
+  },
+  {
+    "id": "INC-2026-0002",
+    "title": "Active Exploitation: Microsoft SharePoint Deserialization of Untrusted Data Vulnerability ",
+    "category": "Exploitation",
+    "system": "SharePoint",
+    "description": "CISA KEV Alert: Active exploitation observed for CVE-2026-50522 in Microsoft SharePoint. Microsoft SharePoint contains a deserialization of untrusted data vulnerability which could allow an unauthorized attacker to execute code over a network.. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "iocs": [
+      {
+        "type": "cve",
+        "value": "CVE-2026-50522"
+      }
+    ],
+    "similar_incidents": [
+      {
+        "incident_id": "INC-2026-0001",
+        "title": "Active Exploitation: Check Point SmartConsole Improper Authentication Vulnerability",
+        "similarity": 68.6
+      }
+    ],
+    "techniques": [
+      {
+        "id": "T1566.002",
+        "name": "Spearphishing link"
+      }
+    ],
+    "risk_score": 51,
+    "severity": "Medium",
+    "status": "Open",
+    "reported_by": "CISA KEV Integration",
+    "created_at": "2026-07-24T06:09:04.119Z",
+    "recommendations": [
+      "CISA Directive: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (Due: 2026-07-25)",
+      {
+        "technique": "T1566.002",
+        "description": "Block the reported link/domain and related infrastructure at the mail gateway or web proxy."
+      },
+      {
+        "technique": "GENERAL",
+        "description": "Document findings and notify affected users once contained."
+      }
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-07-24T06:09:04.119Z",
+        "action": "Incident Created via CISA KEV Sync",
+        "actor": "System",
+        "details": "Auto-generated from CISA KEV Catalog update for CVE-2026-50522"
+      }
+    ]
+  },
+  {
+    "id": "INC-2026-0003",
+    "title": "Active Exploitation: WordPress Core SQL Injection Vulnerability",
+    "category": "Exploitation",
+    "system": "Core",
+    "description": "CISA KEV Alert: Active exploitation observed for CVE-2026-60137 in WordPress Core. WordPress Core contains a SQL injection vulnerability when a plugin or theme passes untrusted input to the parameter. This vulnerability can be chained with CVE-2026-63030 to allow an unauthenticated attacker to gain remote code execution on default WordPress installations.. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "iocs": [
+      {
+        "type": "cve",
+        "value": "CVE-2026-60137"
+      },
+      {
+        "type": "cve",
+        "value": "CVE-2026-63030"
+      }
+    ],
+    "similar_incidents": [
+      {
+        "incident_id": "INC-2026-0002",
+        "title": "Active Exploitation: Microsoft SharePoint Deserialization of Untrusted Data Vulnerability ",
+        "similarity": 64.84
+      },
+      {
+        "incident_id": "INC-2026-0001",
+        "title": "Active Exploitation: Check Point SmartConsole Improper Authentication Vulnerability",
+        "similarity": 61.46
+      }
+    ],
+    "techniques": [
+      {
+        "id": "T1566.002",
+        "name": "Spearphishing link"
+      },
+      {
+        "id": "T1021",
+        "name": "Remote services / lateral movement"
+      }
+    ],
+    "risk_score": 53,
+    "severity": "Medium",
+    "status": "Open",
+    "reported_by": "CISA KEV Integration",
+    "created_at": "2026-07-24T06:09:06.639Z",
+    "recommendations": [
+      "CISA Directive: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (Due: 2026-08-04)",
+      {
+        "technique": "T1566.002",
+        "description": "Block the reported link/domain and related infrastructure at the mail gateway or web proxy."
+      },
+      {
+        "technique": "T1021",
+        "description": "Restrict lateral movement paths (disable unused SMB/RDP) and audit recently used service accounts."
+      },
+      {
+        "technique": "GENERAL",
+        "description": "Document findings and notify affected users once contained."
+      }
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-07-24T06:09:06.639Z",
+        "action": "Incident Created via CISA KEV Sync",
+        "actor": "System",
+        "details": "Auto-generated from CISA KEV Catalog update for CVE-2026-60137"
+      }
+    ]
+  },
+  {
+    "id": "INC-2026-0004",
+    "title": "Active Exploitation: WordPress Core Interpretation Conflict Vulnerability",
+    "category": "Exploitation",
+    "system": "Core",
+    "description": "CISA KEV Alert: Active exploitation observed for CVE-2026-63030 in WordPress Core. WordPress Core contains an interpretation conflict vulnerability that could allow an attacker to perform SQL Injection and achieve Remote Code Execution. This vulnerability can be chained with CVE-2026-60137.. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "iocs": [
+      {
+        "type": "cve",
+        "value": "CVE-2026-63030"
+      },
+      {
+        "type": "cve",
+        "value": "CVE-2026-60137"
+      }
+    ],
+    "similar_incidents": [
+      {
+        "incident_id": "INC-2026-0003",
+        "title": "Active Exploitation: WordPress Core SQL Injection Vulnerability",
+        "similarity": 80.23
+      },
+      {
+        "incident_id": "INC-2026-0002",
+        "title": "Active Exploitation: Microsoft SharePoint Deserialization of Untrusted Data Vulnerability ",
+        "similarity": 68.6
+      },
+      {
+        "incident_id": "INC-2026-0001",
+        "title": "Active Exploitation: Check Point SmartConsole Improper Authentication Vulnerability",
+        "similarity": 64.84
+      }
+    ],
+    "techniques": [
+      {
+        "id": "T1566.002",
+        "name": "Spearphishing link"
+      },
+      {
+        "id": "T1021",
+        "name": "Remote services / lateral movement"
+      }
+    ],
+    "risk_score": 60,
+    "severity": "High",
+    "status": "Open",
+    "reported_by": "CISA KEV Integration",
+    "created_at": "2026-07-24T06:09:09.239Z",
+    "recommendations": [
+      "CISA Directive: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (Due: 2026-07-24)",
+      {
+        "technique": "T1566.002",
+        "description": "Block the reported link/domain and related infrastructure at the mail gateway or web proxy."
+      },
+      {
+        "technique": "T1021",
+        "description": "Restrict lateral movement paths (disable unused SMB/RDP) and audit recently used service accounts."
+      },
+      {
+        "technique": "GENERAL",
+        "description": "Document findings and notify affected users once contained."
+      }
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-07-24T06:09:09.239Z",
+        "action": "Incident Created via CISA KEV Sync",
+        "actor": "System",
+        "details": "Auto-generated from CISA KEV Catalog update for CVE-2026-63030"
+      }
+    ]
+  },
+  {
+    "id": "INC-2026-0005",
+    "title": "Active Exploitation: Langflow Inclusion of Functionality from Untrusted Control Sphere Vulnerability",
+    "category": "Exploitation",
+    "system": "Langflow",
+    "description": "CISA KEV Alert: Active exploitation observed for CVE-2026-0770 in Langflow Langflow. Langflow contains an inclusion of functionality from untrusted control sphere vulnerability that allows remote attackers to execute arbitrary code on affected installations. . Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "iocs": [
+      {
+        "type": "cve",
+        "value": "CVE-2026-0770"
+      }
+    ],
+    "similar_incidents": [
+      {
+        "incident_id": "INC-2026-0002",
+        "title": "Active Exploitation: Microsoft SharePoint Deserialization of Untrusted Data Vulnerability ",
+        "similarity": 69.05
+      },
+      {
+        "incident_id": "INC-2026-0004",
+        "title": "Active Exploitation: WordPress Core Interpretation Conflict Vulnerability",
+        "similarity": 65.17
+      },
+      {
+        "incident_id": "INC-2026-0003",
+        "title": "Active Exploitation: WordPress Core SQL Injection Vulnerability",
+        "similarity": 63.44
+      }
+    ],
+    "techniques": [
+      {
+        "id": "T1566.002",
+        "name": "Spearphishing link"
+      }
+    ],
+    "risk_score": 51,
+    "severity": "Medium",
+    "status": "Open",
+    "reported_by": "CISA KEV Integration",
+    "created_at": "2026-07-24T06:09:12.172Z",
+    "recommendations": [
+      "CISA Directive: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (Due: 2026-07-24)",
+      {
+        "technique": "T1566.002",
+        "description": "Block the reported link/domain and related infrastructure at the mail gateway or web proxy."
+      },
+      {
+        "technique": "GENERAL",
+        "description": "Document findings and notify affected users once contained."
+      }
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-07-24T06:09:12.172Z",
+        "action": "Incident Created via CISA KEV Sync",
+        "actor": "System",
+        "details": "Auto-generated from CISA KEV Catalog update for CVE-2026-0770"
+      }
+    ]
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "CVE-2026-16232",
+    "description": "Check Point SmartConsole contains an improper authentication vulnerability which could allow an unauthenticated remote attacker to obtain an application login token and use it to authenticate with full administrative privileges.",
+    "cvss": 9.1,
+    "affected_products": [
+      "Check Point",
+      "SmartConsole"
+    ],
+    "published": "2026-07-22"
+  },
+  {
+    "id": "CVE-2026-50522",
+    "description": "Microsoft SharePoint contains a deserialization of untrusted data vulnerability which could allow an unauthorized attacker to execute code over a network.",
+    "cvss": 9.8,
+    "affected_products": [
+      "Microsoft",
+      "SharePoint"
+    ],
+    "published": "2026-07-22"
+  },
+  {
+    "id": "CVE-2026-60137",
+    "description": "WordPress Core contains a SQL injection vulnerability when a plugin or theme passes untrusted input to the parameter. This vulnerability can be chained with CVE-2026-63030 to allow an unauthenticated attacker to gain remote code execution on default WordPress installations.",
+    "cvss": 5.9,
+    "affected_products": [
+      "WordPress",
+      "Core"
+    ],
+    "published": "2026-07-21"
+  },
+  {
+    "id": "CVE-2026-63030",
+    "description": "WordPress Core contains an interpretation conflict vulnerability that could allow an attacker to perform SQL Injection and achieve Remote Code Execution. This vulnerability can be chained with CVE-2026-60137.",
+    "cvss": 9.8,
+    "affected_products": [
+      "WordPress",
+      "Core"
+    ],
+    "published": "2026-07-21"
+  },
+  {
+    "id": "CVE-2026-0770",
+    "description": "Langflow contains an inclusion of functionality from untrusted control sphere vulnerability that allows remote attackers to execute arbitrary code on affected installations. ",
+    "cvss": 9.8,
+    "affected_products": [
+      "Langflow",
+      "Langflow"
+    ],
+    "published": "2026-07-21"
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "HIST-KEV-CVE-2021-27137",
+    "title": "Exploitation of CVE-2021-27137 in DD-WRT DD-WRT",
+    "category": "Exploitation",
+    "description": "DD-WRT contains a stack-based buffer overflow vulnerability that could allow an unauthenticated attacker to overflow an internal buffer used by UPnP and trigger a code execution vulnerability.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-21"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-58644",
+    "title": "Exploitation of CVE-2026-58644 in Microsoft SharePoint",
+    "category": "Exploitation",
+    "description": "Microsoft SharePoint contains a deserialization of untrusted data vulnerability that allows an unauthorized attacker to execute code over a network.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-16"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-25089",
+    "title": "Exploitation of CVE-2026-25089 in Fortinet FortiSandbox",
+    "category": "Exploitation",
+    "description": "Fortinet FortiSandbox, FortiSandbox Cloud, and FortiSandbox PaaS contain an OS command injection vulnerability that allows an unauthenticated attacker to execute unauthorized commands via specifically crafted HTTP requests.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-16"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-39808",
+    "title": "Exploitation of CVE-2026-39808 in Fortinet FortiSandbox",
+    "category": "Exploitation",
+    "description": "Fortinet FortiSandbox contains an OS command injection vulnerability that could allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP requests.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-16"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-46817",
+    "title": "Exploitation of CVE-2026-46817 in Oracle E-Business Suite",
+    "category": "Exploitation",
+    "description": "Oracle E-Business Suite contains an improper privilege management vulnerability that allows an unauthenticated attacker with network access via HTTP to compromise Oracle Payments. Successful attacks of this vulnerability can result in takeover of Oracle Payments.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-15"
+  },
+  {
+    "id": "HIST-KEV-CVE-2023-4346",
+    "title": "Exploitation of CVE-2023-4346 in KNX Association KNX Protocol Connection Authorization Option 1",
+    "category": "Exploitation",
+    "description": "KNX Association KNX Protocol Connection Authorization Option 1 contains an overly restrictive account lockout mechanism vulnerability that could allow an attacker to purge all devices without additional security options enabled and set a BCU key to lock the device. . Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-15"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-56155",
+    "title": "Exploitation of CVE-2026-56155 in Microsoft Active Directory Federation Services",
+    "category": "Exploitation",
+    "description": "Microsoft Active Directory Federation Services contains an insufficient granularity of access control vulnerability that allows an authorized attacker to elevate privileges locally.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-14"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-56164",
+    "title": "Exploitation of CVE-2026-56164 in Microsoft SharePoint Server",
+    "category": "Exploitation",
+    "description": "Microsoft SharePoint contains a missing authentication for critical function vulnerability that allows an unauthorized attacker to elevate privileges over a network.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-14"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-15409",
+    "title": "Exploitation of CVE-2026-15409 in SonicWall SMA1000 Appliances",
+    "category": "Exploitation",
+    "description": "SonicWall SMA1000 Appliances contain a server-side request forgery vulnerability that could allow a remote unauthenticated attacker to potentially cause the appliance to make requests to unintended location.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-14"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-15410",
+    "title": "Exploitation of CVE-2026-15410 in SonicWall SMA1000 Appliances",
+    "category": "Exploitation",
+    "description": "SonicWall SMA1000 Appliances contain a code injection vulnerability which in specific conditions could potentially enable a remote authenticated attacker as administrator to execute arbitrary OS commands.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-14"
+  },
+  {
+    "id": "HIST-KEV-CVE-2008-4128",
+    "title": "Exploitation of CVE-2008-4128 in Cisco IOS",
+    "category": "Exploitation",
+    "description": "Cisco IOS 12.4 contains multiple cross-site forgery vulnerabilities that allows remote attackers to execute arbitrary commands via (1) a certain \"show privilege\" command to the /level/15/exec/- URI, and (2) a certain \"alias exec\" command to the /level/15/exec/-/configure/http URI.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-13"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-56291",
+    "title": "Exploitation of CVE-2026-56291 in Balbooa Forms",
+    "category": "Exploitation",
+    "description": "Balbooa Forms contains an unrestricted upload of file with dangerous type vulnerability that allows an unauthenticated arbitrary file upload which could allow uploading of executable files leading to full RCE.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-10"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-48939",
+    "title": "Exploitation of CVE-2026-48939 in iCagenda iCagenda",
+    "category": "Exploitation",
+    "description": "iCagenda contains an unrestricted upload of file with dangerous type vulnerability that allows the upload of arbitrary files in the file attachment feature, ultimately resulting in PHP code upload and execution.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-10"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-48908",
+    "title": "Exploitation of CVE-2026-48908 in JoomShaper SP Page Builder",
+    "category": "Exploitation",
+    "description": "JoomShaper SP Page Builder contains an unrestricted upload of file with dangerous type vulnerability that allows unauthenticated users to upload arbitrary files, ultimately resulting in the upload and execution of PHP code.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-07"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-55255",
+    "title": "Exploitation of CVE-2026-55255 in Langflow Langflow",
+    "category": "Exploitation",
+    "description": "Langflow contains an authorization bypass through user-controlled key vulnerability which allows an authenticated attacker to execute any flow belonging to another user by specifying the victim's flow ID in the request.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-07"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-56290",
+    "title": "Exploitation of CVE-2026-56290 in Joomlack Page Builder",
+    "category": "Exploitation",
+    "description": "Joomlack Page Builder contains an improper access control vulnerability that could allow for remote code execution via unauthenticated arbitrary file upload.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-07"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-48282",
+    "title": "Exploitation of CVE-2026-48282 in Adobe ColdFusion",
+    "category": "Exploitation",
+    "description": "Adobe ColdFusion contains a path traversal vulnerability that could lead to arbitrary code execution in the context of the current user.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-07"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-45659",
+    "title": "Exploitation of CVE-2026-45659 in Microsoft SharePoint Server",
+    "category": "Exploitation",
+    "description": "Microsoft SharePoint Server contains a deserialization of untrusted data vulnerability which allows an authorized attacker to execute code over a network.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-07-01"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-48558",
+    "title": "Exploitation of CVE-2026-48558 in SimpleHelp  SimpleHelp",
+    "category": "Exploitation",
+    "description": "SimpleHelp contains an authentication bypass vulnerability in the OIDC authentication flow. When OIDC authentication is configured, identity tokens submitted during login are accepted without verifying their cryptographic signature. In a vulnerable configuration, a remote, unauthenticated attacker can submit a forged token containing arbitrary identity claims to obtain a fully authenticated technician session. In some configurations, this may also allow bypass of multi-factor authentication.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-06-29"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-12569",
+    "title": "Exploitation of CVE-2026-12569 in PTC Windchill and FlexPLM",
+    "category": "Exploitation",
+    "description": "PTC Windchill and FlexPLM contains an improper input validation vulnerability allowing an unauthenticated, remote attacker to execute arbitrary code by sending a malicious request to the network.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-06-25"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-20230",
+    "title": "Exploitation of CVE-2026-20230 in Cisco Unified Communications Manager",
+    "category": "Exploitation",
+    "description": "Cisco Unified Communications Manager (Unified CM) and Cisco Unified Communications Manager Session Management Edition (Unified CM SME) contain a server-side request forgery (SSRF) Vulnerability that could allow an unauthenticated, remote attacker to write files to the underlying operating system that could be used later to elevate to root.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-06-25"
+  },
+  {
+    "id": "HIST-KEV-CVE-2025-67038",
+    "title": "Exploitation of CVE-2025-67038 in Lantronix EDS5000",
+    "category": "Exploitation",
+    "description": "Lantronix EDS5000 contains a code injection vulnerability that could allow attackers to inject arbitrary OS commands into the username parameter. Injected commands are executed with root privileges.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-06-23"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-34910",
+    "title": "Exploitation of CVE-2026-34910 in Ubiquiti UniFi OS",
+    "category": "Exploitation",
+    "description": "Ubiquiti UniFi OS contains an improper input validation vulnerability which could allow a malicious actor with access to the network to conduct command injection.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-06-23"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-34909",
+    "title": "Exploitation of CVE-2026-34909 in Ubiquiti UniFi OS",
+    "category": "Exploitation",
+    "description": "Ubiquiti UniFi OS contains a path traversal vulnerability which could allow a malicious actor with access to the network to access files on the underlying system that could be manipulated to access an underlying account.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-06-23"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-34908",
+    "title": "Exploitation of CVE-2026-34908 in Ubiquiti UniFi OS",
+    "category": "Exploitation",
+    "description": "Ubiquiti UniFi OS contains an improper access control vulnerability which could allow a malicious actor with access to the network to make unauthorized changes to the system.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-06-23"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-20253",
+    "title": "Exploitation of CVE-2026-20253 in Splunk Enterprise",
+    "category": "Exploitation",
+    "description": "Splunk Enterprise contains a missing authentication for critical function vulnerability which could allow an unauthenticated user to create or truncate arbitrary files through a PostgreSQL sidecar service endpoint.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-06-18"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-48907",
+    "title": "Exploitation of CVE-2026-48907 in Widget Factory Joomla Content Editor ",
+    "category": "Exploitation",
+    "description": "Widget Factory Joomla Content Editor contains an improper access control vulnerability which could allow for upload and execution of PHP code via the creation of new editor profiles for unauthenticated users. . Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-06-16"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-54420",
+    "title": "Exploitation of CVE-2026-54420 in LiteSpeed cPanel Plugin",
+    "category": "Exploitation",
+    "description": "LiteSpeed cPanel plugin contains a UNIX symbolic link (Symlink) following vulnerability that could allow a user with FTP or web shell access on a shared hosting server running CloudLinux/CageFS.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-06-15"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-20262",
+    "title": "Exploitation of CVE-2026-20262 in Cisco Catalyst SD-WAN Manager",
+    "category": "Exploitation",
+    "description": "Cisco Catalyst SD-WAN Manager contains a directory or path traversal vulnerability that could allow an authenticated, remote attacker to create a file or overwrite any file on the filesystem of an affected system.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-06-15"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-35273",
+    "title": "Exploitation of CVE-2026-35273 in Oracle  PeopleSoft Enterprise PeopleTools",
+    "category": "Exploitation",
+    "description": "Oracle PeopleSoft Enterprise PeopleTools contains a missing authentication for critical function vulnerability which could allow an unauthenticated attacker to obtain takeover of PeopleSoft Enterprise PeopleTools.. Known ransomware campaign: Known. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-06-12"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-10520",
+    "title": "Exploitation of CVE-2026-10520 in Ivanti Sentry",
+    "category": "Exploitation",
+    "description": "Ivanti Sentry (formerly known as MobileIron Sentry) contains an OS command injection vulnerability which could allow a remote unauthenticated user to achieve root-level remote code execution. This vulnerability can be successfully exploited in cases where the Sentry appliance is in an unmanaged state with its endpoints externally reachable. The use of mTLS with EPMM or restricted HTTPS access through Neurons for MDM makes interfaces inaccessible to external actors.. Known ransomware campaign: Unknown. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "date": "2026-06-11"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-11645",
+    "title": "Exploitation of CVE-2026-11645 in Google Chromium V8",
+    "category": "Exploitation",
+    "description": "Google Chromium V8 out-of-bounds read and write vulnerability that could allow a remote attacker to execute arbitrary code inside a sandbox via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.. Known ransomware campaign: Unknown. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-06-09"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-7473",
+    "title": "Exploitation of CVE-2026-7473 in Arista Extensible Operating System",
+    "category": "Exploitation",
+    "description": "Arista Extensible Operating System (EOS) contains an incomplete comparison with missing factors vulnerability when the switch incorrectly decapsulate and forwards other unexpected tunneled packet with a destination IP matching its configured decapsulation IP.. Known ransomware campaign: Unknown. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-06-09"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-20245",
+    "title": "Exploitation of CVE-2026-20245 in Cisco Catalyst SD-WAN Manager",
+    "category": "Exploitation",
+    "description": "Cisco Catalyst SD-WAN Manager formerly SD-WAN vManage contains an improper encoding or escaping of output vulnerability. This vulnerability could allow an authenticated, local attacker to execute arbitrary commands as root by supplying a crafted file to the affected system.. Known ransomware campaign: Unknown. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-06-09"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-42271",
+    "title": "Exploitation of CVE-2026-42271 in BerriAI LiteLLM",
+    "category": "Exploitation",
+    "description": "BerriAI LiteLLM contains a command injection vulnerability that could allow any authenticated user, including holders of low-privilege internal-user keys, to run arbitrary commands on the host.. Known ransomware campaign: Unknown. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-06-08"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-50751",
+    "title": "Exploitation of CVE-2026-50751 in Check Point Security Gateway",
+    "category": "Exploitation",
+    "description": "Check Point Security Gateway contains an improper authentication vulnerability in IKEv1 key exchange that could allow an unauthenticated remote attacker to bypass user authentication and establish a remote access VPN connection without a valid user password.. Known ransomware campaign: Known. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-06-08"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-28318",
+    "title": "Exploitation of CVE-2026-28318 in SolarWinds Serv-U",
+    "category": "Exploitation",
+    "description": "SolarWinds Serv-U contains an uncontrolled resource consumption vulnerability that allows specially crafted POST requests using the Content-Encoding: deflate header to crash the Serv-U service without authentication.. Known ransomware campaign: Unknown. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-06-05"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-45247",
+    "title": "Exploitation of CVE-2026-45247 in Mirasvit Mirasvit Full Page Cache Warmer",
+    "category": "Exploitation",
+    "description": "Mirasvit Full Page Cache Warmer contains a deserialization of untrusted data vulnerability that could allow unauthenticated attackers to achieve remote code execution by supplying a crafted serialized PHP object in the CacheWarmer cookie.. Known ransomware campaign: Unknown. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-06-03"
+  },
+  {
+    "id": "HIST-KEV-CVE-2022-0492",
+    "title": "Exploitation of CVE-2022-0492 in Linux Kernel",
+    "category": "Exploitation",
+    "description": "Linux Kernel contains an improper authentication vulnerability which could allow for privilege escalation via the cgroups v1 release_agent feature.. Known ransomware campaign: Unknown. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-06-02"
+  },
+  {
+    "id": "HIST-KEV-CVE-2025-48595",
+    "title": "Exploitation of CVE-2025-48595 in Android Framework",
+    "category": "Exploitation",
+    "description": "Android Framework contains an integer overflow vulnerability that allows for code execution that could allow for local privilege escalation.. Known ransomware campaign: Unknown. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-06-02"
+  },
+  {
+    "id": "HIST-KEV-CVE-2024-21182",
+    "title": "Exploitation of CVE-2024-21182 in Oracle WebLogic Server",
+    "category": "Exploitation",
+    "description": "Oracle WebLogic contains an unspecified vulnerability that could allow an unauthenticated attacker with network access via T3, IIOP to compromise Oracle WebLogic Server. Successful attacks of this vulnerability can result in unauthorized access to critical data or complete access to all Oracle WebLogic Server accessible data.. Known ransomware campaign: Unknown. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-06-01"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-0257",
+    "title": "Exploitation of CVE-2026-0257 in Palo Alto Networks PAN-OS",
+    "category": "Exploitation",
+    "description": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability that allows attackers to bypass security restrictions and establish an unauthorized VPN connection.. Known ransomware campaign: Known. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-05-29"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-48027",
+    "title": "Exploitation of CVE-2026-48027 in Nx Nx Console",
+    "category": "Exploitation",
+    "description": "Nx Console contains an embedded malicious code vulnerability that allowed a malicious version of Nx Console to be published. The compromised extension fetched an obfuscated payload that could harvested credentials from multiple sources on disk and in memory.. Known ransomware campaign: Known. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-05-27"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-45321",
+    "title": "Exploitation of CVE-2026-45321 in TanStack TanStack",
+    "category": "Exploitation",
+    "description": "TanStack contains an unspecified vulnerability that allowed malicious versions of the product to be published to the npm registry to publish credential-stealing malware under a trusted identity.. Known ransomware campaign: Known. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-05-27"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-8398",
+    "title": "Exploitation of CVE-2026-8398 in Daemon Daemon Tools Lite",
+    "category": "Exploitation",
+    "description": "Daemon Tools contains an unspecified vulnerability that has a high impact on confidentiality, integrity, and availability.. Known ransomware campaign: Unknown. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-05-27"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-48172",
+    "title": "Exploitation of CVE-2026-48172 in LiteSpeed cPanel Plugin",
+    "category": "Exploitation",
+    "description": "LiteSpeed cPanel Plugin contains privilege escalation vulnerability that is exposed via the user-end cPanel plugin, which can be abused by any cPanel user account to execute arbitrary scripts with root privileges.. Known ransomware campaign: Unknown. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-05-26"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-9082",
+    "title": "Exploitation of CVE-2026-9082 in Drupal Core",
+    "category": "Exploitation",
+    "description": "Drupal Core contains a SQL injection vulnerability that could allow for privilege escalation and remote code execution via specially crafted requests sent with the database abstraction API.. Known ransomware campaign: Unknown. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-05-22"
+  },
+  {
+    "id": "HIST-KEV-CVE-2025-34291",
+    "title": "Exploitation of CVE-2025-34291 in Langflow Langflow",
+    "category": "Exploitation",
+    "description": "Langflow contains an origin validation error vulnerability in which an overly permissive CORS configuration combined with a refresh token cookie configured as SameSite=None allows a malicious webpage to perform cross-origin requests that include credentials and successfully call the refresh endpoint. This could allow the attacker to execute arbitrary code and achieve full system compromise via obtained tokens that permit access to authenticated endpoints.. Known ransomware campaign: Unknown. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-05-21"
+  },
+  {
+    "id": "HIST-KEV-CVE-2026-34926",
+    "title": "Exploitation of CVE-2026-34926 in Trend Micro Apex One",
+    "category": "Exploitation",
+    "description": "Trend Micro Apex One (on-premise) contains a directory traversal vulnerability that could allow a pre-authenticated local attacker to modify a key table on the server to inject malicious code to deploy to agents on affected installations.. Known ransomware campaign: Unknown. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-05-21"
+  },
+  {
+    "id": "HIST-KEV-CVE-2008-4250",
+    "title": "Exploitation of CVE-2008-4250 in Microsoft Windows",
+    "category": "Exploitation",
+    "description": "Microsoft Windows contains a buffer overflow vulnerability in the Windows Server Service that allows remote attackers to execute arbitrary code via a crafted RPC request that triggers an overflow during path canonicalization.. Known ransomware campaign: Unknown. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "date": "2026-05-20"
+  }
+]

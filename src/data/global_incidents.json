@@ -1,0 +1,1556 @@
+[
+  {
+    "id": "INC-GLOBAL-001",
+    "title": "U.S. Treasury third-party vendor breach exposes 3,000 unclassified documents",
+    "category": "Supply Chain Attack",
+    "system": "U.S. Department of the Treasury / IT contractor",
+    "description": "Chinese state-linked hackers compromised a third-party contractor providing IT services to the U.S. Treasury. Roughly 3,000 unclassified documents tied to senior officials and financial oversight offices were exposed, highlighting serious risks in government supply-chain security.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1195",
+        "name": "Supply Chain Compromise"
+      }
+    ],
+    "risk_score": 93,
+    "severity": "Critical",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2024-12-08T09:00:00Z",
+    "updated_at": "2024-12-08T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2024-12-08T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "U.S. Department of the Treasury / IT contractor",
+    "assigned_to": "Unassigned",
+    "priority": "P1 — Critical",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-002",
+    "title": "North Korean actors steal and launder millions from cryptocurrency exchanges",
+    "category": "Financial Theft",
+    "system": "Cryptocurrency exchange platforms",
+    "description": "North Korean hackers stole millions of dollars from crypto platforms and moved the funds through mixing services to obscure their origin. Proceeds are assessed to help finance North Korea's weapons programs and the thefts damaged trust in cryptocurrency platforms.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1657",
+        "name": "Financial Theft"
+      }
+    ],
+    "risk_score": 78,
+    "severity": "High",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2024-01-15T09:00:00Z",
+    "updated_at": "2024-01-15T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2024-01-15T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Cryptocurrency exchange platforms",
+    "assigned_to": "Unassigned",
+    "priority": "P2 — High Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-003",
+    "title": "Russian actors launch 85,000+ attacks against Romanian election systems",
+    "category": "Hacktivism",
+    "system": "Romanian election infrastructure",
+    "description": "Ahead of Romania's presidential election, Russian hackers launched more than 85,000 attacks against election-related systems. Stolen credentials were later leaked on Russian hacker forums, threatening election integrity and public confidence.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "risk_score": 93,
+    "severity": "Critical",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2024-12-03T09:00:00Z",
+    "updated_at": "2024-12-03T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2024-12-03T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Romanian election infrastructure",
+    "assigned_to": "Unassigned",
+    "priority": "P1 — Critical",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-004",
+    "title": "Salt Typhoon compromises telecom providers across 20+ countries",
+    "category": "Cyber Espionage",
+    "system": "Global telecommunications carriers",
+    "description": "Chinese state-sponsored group Salt Typhoon infiltrated telecom providers in the U.S. and more than twenty other countries, gaining access to call data, lawful surveillance requests, and private communications. The campaign enabled long-term intelligence collection on political figures.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "risk_score": 93,
+    "severity": "Critical",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2024-11-13T09:00:00Z",
+    "updated_at": "2024-11-13T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2024-11-13T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Global telecommunications carriers",
+    "assigned_to": "Unassigned",
+    "priority": "P1 — Critical",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-005",
+    "title": "FINTRAC shuts down Canadian financial intelligence system after cyber incident",
+    "category": "Service Disruption",
+    "system": "FINTRAC financial intelligence system",
+    "description": "Canada's financial intelligence unit FINTRAC took its corporate systems offline following a cyber incident. The attacker remains unidentified; anti-money-laundering operations were disrupted, temporarily limiting the government's ability to monitor and investigate financial crime.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      }
+    ],
+    "risk_score": 78,
+    "severity": "High",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2024-03-11T09:00:00Z",
+    "updated_at": "2024-03-11T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2024-03-11T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "FINTRAC financial intelligence system",
+    "assigned_to": "Unassigned",
+    "priority": "P2 — High Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-006",
+    "title": "Pro-Russian groups hit South Korean government and civilian websites",
+    "category": "Hacktivism",
+    "system": "South Korean government and civilian web portals",
+    "description": "Following political developments over Ukraine, South Korean government and civilian websites were targeted in a wave of attacks claimed by several pro-Russian hacktivist groups seeking to pressure Seoul over its Ukraine-related decisions.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1498",
+        "name": "Network Denial of Service"
+      }
+    ],
+    "risk_score": 58,
+    "severity": "Medium",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2024-11-05T09:00:00Z",
+    "updated_at": "2024-11-05T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2024-11-05T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "South Korean government and civilian web portals",
+    "assigned_to": "Unassigned",
+    "priority": "P3 — Medium Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-007",
+    "title": "Iranian hackers breach IT network tied to Israeli nuclear facility",
+    "category": "Cyber Espionage",
+    "system": "Israeli nuclear research IT network",
+    "description": "Iranian hackers breached a connected IT network associated with an Israeli nuclear facility and leaked sensitive documents online. Operational technology systems remained secure, but the incident heightened regional security and geopolitical tensions.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1005",
+        "name": "Data from Local System"
+      }
+    ],
+    "risk_score": 78,
+    "severity": "High",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2024-03-20T09:00:00Z",
+    "updated_at": "2024-03-20T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2024-03-20T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Israeli nuclear research IT network",
+    "assigned_to": "Unassigned",
+    "priority": "P2 — High Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-008",
+    "title": "Chinese actors access at least twenty Canadian government networks",
+    "category": "Cyber Espionage",
+    "system": "Canadian federal government networks",
+    "description": "Canadian authorities confirmed Chinese state-sponsored hackers accessed at least twenty government systems over several years. The operations involved espionage and political surveillance, prompting national security concerns.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "risk_score": 93,
+    "severity": "Critical",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2024-10-30T09:00:00Z",
+    "updated_at": "2024-10-30T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2024-10-30T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Canadian federal government networks",
+    "assigned_to": "Unassigned",
+    "priority": "P1 — Critical",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-009",
+    "title": "Chinese hackers access phones used by Trump and Harris campaign figures",
+    "category": "Cyber Espionage",
+    "system": "U.S. political campaign mobile devices",
+    "description": "Chinese hackers accessed phones used by senior U.S. political figures connected to the Trump and Harris campaigns. The FBI opened an investigation and the intrusion raised significant election security concerns.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1636",
+        "name": "Protected User Data"
+      }
+    ],
+    "risk_score": 93,
+    "severity": "Critical",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2024-10-25T09:00:00Z",
+    "updated_at": "2024-10-25T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2024-10-25T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "U.S. political campaign mobile devices",
+    "assigned_to": "Unassigned",
+    "priority": "P1 — Critical",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-010",
+    "title": "Russian probing of Ukrainian power grid networks intensifies",
+    "category": "Critical Infrastructure",
+    "system": "Ukrainian energy sector networks",
+    "description": "Russian hackers scanned Ukrainian energy networks and sharply increased access attempts. No blackout occurred, but the reconnaissance signaled preparation for future disruptive attacks on the grid.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1595",
+        "name": "Active Scanning"
+      }
+    ],
+    "risk_score": 78,
+    "severity": "High",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2023-12-12T09:00:00Z",
+    "updated_at": "2023-12-12T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2023-12-12T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Ukrainian energy sector networks",
+    "assigned_to": "Unassigned",
+    "priority": "P2 — High Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-011",
+    "title": "Russian cyberattacks disrupt Estonian and Latvian government portals",
+    "category": "Hacktivism",
+    "system": "Estonian and Latvian government portals",
+    "description": "Russian hackers targeted government portals in Estonia and Latvia, causing temporary service outages. The politically motivated attacks followed Baltic support for Ukraine.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1498",
+        "name": "Network Denial of Service"
+      }
+    ],
+    "risk_score": 58,
+    "severity": "Medium",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2023-11-20T09:00:00Z",
+    "updated_at": "2023-11-20T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2023-11-20T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Estonian and Latvian government portals",
+    "assigned_to": "Unassigned",
+    "priority": "P3 — Medium Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-012",
+    "title": "Chinese campaign maintains long-term access to Southeast Asian governments",
+    "category": "Cyber Espionage",
+    "system": "Southeast Asian government networks",
+    "description": "A Chinese espionage campaign infiltrated government networks across Southeast Asia and maintained long-term access to monitor data, focusing on regional political intelligence.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1071",
+        "name": "Application Layer Protocol"
+      }
+    ],
+    "risk_score": 78,
+    "severity": "High",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2023-10-10T09:00:00Z",
+    "updated_at": "2023-10-10T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2023-10-10T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Southeast Asian government networks",
+    "assigned_to": "Unassigned",
+    "priority": "P2 — High Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-013",
+    "title": "Iranian hackers disrupt Albanian government digital services",
+    "category": "Service Disruption",
+    "system": "Albanian government public services",
+    "description": "Iranian hackers disrupted Albanian government digital services, taking public systems offline for days. The incident followed diplomatic tensions between Tirana and Tehran.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1485",
+        "name": "Data Destruction"
+      }
+    ],
+    "risk_score": 78,
+    "severity": "High",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2023-10-05T09:00:00Z",
+    "updated_at": "2023-10-05T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2023-10-05T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Albanian government public services",
+    "assigned_to": "Unassigned",
+    "priority": "P2 — High Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-014",
+    "title": "Ransomware wipes months of Sri Lankan government cloud data",
+    "category": "Ransomware",
+    "system": "Sri Lankan government cloud email systems",
+    "description": "Attackers gained unauthorized access and deleted months of Sri Lankan government cloud data. Backup systems failed to restore the information, causing long-term disruption to public services.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      }
+    ],
+    "risk_score": 93,
+    "severity": "Critical",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2023-09-15T09:00:00Z",
+    "updated_at": "2023-09-15T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2023-09-15T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Sri Lankan government cloud email systems",
+    "assigned_to": "Unassigned",
+    "priority": "P1 — Critical",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-015",
+    "title": "Russian actors hijack Pakistani hacking group's infrastructure",
+    "category": "Cyber Espionage",
+    "system": "Compromised threat-actor infrastructure",
+    "description": "Russian hackers secretly took control of systems operated by a Pakistani hacking group and reviewed sensitive data stolen from South Asian government and military targets, demonstrating state exploitation of other cybercriminal groups.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1584",
+        "name": "Compromise Infrastructure"
+      }
+    ],
+    "risk_score": 78,
+    "severity": "High",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2024-12-04T09:00:00Z",
+    "updated_at": "2024-12-04T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2024-12-04T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Compromised threat-actor infrastructure",
+    "assigned_to": "Unassigned",
+    "priority": "P2 — High Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-016",
+    "title": "Phishing campaign targets Ukrainian armed forces and defense firms",
+    "category": "Phishing",
+    "system": "Ukrainian military messaging and internal systems",
+    "description": "Russian attackers sent phishing messages to Ukrainian military personnel and defense companies, deploying malware to steal credentials from messaging platforms and internal systems, risking exposure of sensitive military operations.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      }
+    ],
+    "risk_score": 78,
+    "severity": "High",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2024-12-17T09:00:00Z",
+    "updated_at": "2024-12-17T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2024-12-17T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Ukrainian military messaging and internal systems",
+    "assigned_to": "Unassigned",
+    "priority": "P2 — High Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-017",
+    "title": "Fake Amazon and Microsoft cloud emails harvest Ukrainian credentials",
+    "category": "Phishing",
+    "system": "Ukrainian military and government mailboxes",
+    "description": "Russian hackers sent emails disguised as Amazon and Microsoft notifications to steal credentials from Ukrainian military and government users, increasing the risk of unauthorized access to sensitive systems.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      }
+    ],
+    "risk_score": 78,
+    "severity": "High",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2024-10-18T09:00:00Z",
+    "updated_at": "2024-10-18T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2024-10-18T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Ukrainian military and government mailboxes",
+    "assigned_to": "Unassigned",
+    "priority": "P2 — High Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-018",
+    "title": "Spearphishing campaign targets Kazakhstan's diplomatic institutions",
+    "category": "Phishing",
+    "system": "Kazakh diplomatic institutions",
+    "description": "Suspected Russian-linked hackers launched phishing attacks against Kazakhstan's diplomatic institutions, embedding malicious code inside fake official-looking diplomatic documents to conduct espionage on foreign policy communications.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1204",
+        "name": "User Execution"
+      }
+    ],
+    "risk_score": 78,
+    "severity": "High",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2025-01-22T09:00:00Z",
+    "updated_at": "2025-01-22T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2025-01-22T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Kazakh diplomatic institutions",
+    "assigned_to": "Unassigned",
+    "priority": "P2 — High Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-019",
+    "title": "North Korean actors steal $1.5B in Ethereum from ByBit exchange",
+    "category": "Financial Theft",
+    "system": "ByBit exchange / third-party wallet software",
+    "description": "North Korean hackers carried out the largest cryptocurrency theft ever recorded, exploiting a vulnerability in third-party wallet software to steal roughly $1.5 billion worth of Ethereum from the ByBit exchange.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1195",
+        "name": "Supply Chain Compromise"
+      }
+    ],
+    "risk_score": 93,
+    "severity": "Critical",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2025-02-21T09:00:00Z",
+    "updated_at": "2025-02-21T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2025-02-21T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "ByBit exchange / third-party wallet software",
+    "assigned_to": "Unassigned",
+    "priority": "P1 — Critical",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-020",
+    "title": "Chinese front companies run fake recruitment against U.S. federal workers",
+    "category": "Social Engineering",
+    "system": "Laid-off U.S. federal employees",
+    "description": "Front companies linked to a Chinese technology firm targeted recently laid-off U.S. federal employees with fake job advertisements. Authorities warned the campaign resembled foreign intelligence recruitment tactics.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1585",
+        "name": "Establish Accounts"
+      }
+    ],
+    "risk_score": 58,
+    "severity": "Medium",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2025-03-12T09:00:00Z",
+    "updated_at": "2025-03-12T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2025-03-12T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Laid-off U.S. federal employees",
+    "assigned_to": "Unassigned",
+    "priority": "P3 — Medium Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-021",
+    "title": "OCC breach exposes emails of more than 100 U.S. bank regulators",
+    "category": "Data Breach",
+    "system": "Office of the Comptroller of the Currency email",
+    "description": "Hackers used a compromised administrator account to secretly monitor emails from over 100 U.S. bank regulators at the OCC. The exposed correspondence contained sensitive details about regulated financial institutions.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "risk_score": 93,
+    "severity": "Critical",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2025-04-08T09:00:00Z",
+    "updated_at": "2025-04-08T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2025-04-08T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Office of the Comptroller of the Currency email",
+    "assigned_to": "Unassigned",
+    "priority": "P1 — Critical",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-022",
+    "title": "Morocco's social security fund leaks data of two million citizens",
+    "category": "Data Breach",
+    "system": "Morocco National Social Security Fund (CNSS)",
+    "description": "Hackers linked to Algeria breached Morocco's National Social Security Fund and leaked personal and financial information belonging to around two million customers.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1213",
+        "name": "Data from Information Repositories"
+      }
+    ],
+    "risk_score": 78,
+    "severity": "High",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2025-04-09T09:00:00Z",
+    "updated_at": "2025-04-09T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2025-04-09T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Morocco National Social Security Fund (CNSS)",
+    "assigned_to": "Unassigned",
+    "priority": "P2 — High Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-023",
+    "title": "China-linked actors exploit critical Microsoft SharePoint flaws",
+    "category": "Vulnerability Exploitation",
+    "system": "On-premises Microsoft SharePoint servers",
+    "description": "China-linked attackers exploited critical vulnerabilities in on-premises Microsoft SharePoint, compromising U.S. government agencies and international companies through unauthenticated remote code execution.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "risk_score": 93,
+    "severity": "Critical",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2025-07-20T09:00:00Z",
+    "updated_at": "2025-07-20T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2025-07-20T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "On-premises Microsoft SharePoint servers",
+    "assigned_to": "Unassigned",
+    "priority": "P1 — Critical",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-024",
+    "title": "Ransomware on airport software disrupts Heathrow and European hubs",
+    "category": "Ransomware",
+    "system": "European airport check-in and boarding platforms",
+    "description": "A ransomware attack against a shared airport operations platform shut down check-in and boarding systems at major European airports including Heathrow, forcing airlines to process passengers manually.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      }
+    ],
+    "risk_score": 93,
+    "severity": "Critical",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2025-09-20T09:00:00Z",
+    "updated_at": "2025-09-20T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2025-09-20T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "European airport check-in and boarding platforms",
+    "assigned_to": "Unassigned",
+    "priority": "P1 — Critical",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-025",
+    "title": "SAP SE Kubernetes secrets exposed in public GitHub repositories",
+    "category": "Data Breach",
+    "system": "SAP SE cloud deployment pipelines",
+    "description": "Kubernetes Secrets belonging to SAP SE were found exposed in public GitHub repositories, granting access to over 95 million artefacts including credentials and deployment permissions for hundreds of organizations. SAP remediated the issue quickly.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1552",
+        "name": "Unsecured Credentials"
+      }
+    ],
+    "risk_score": 93,
+    "severity": "Critical",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2023-11-21T09:00:00Z",
+    "updated_at": "2023-11-21T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2023-11-21T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "SAP SE cloud deployment pipelines",
+    "assigned_to": "Unassigned",
+    "priority": "P1 — Critical",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-026",
+    "title": "TmaxSoft leaks over 56 million sensitive records for two years",
+    "category": "Data Breach",
+    "system": "TmaxSoft internal Kibana instance",
+    "description": "South Korean IT firm TmaxSoft leaked more than 56 million records including employee contact details, internal emails, and contract information. The data remained exposed for two years, raising phishing and supply-chain attack risk.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1530",
+        "name": "Data from Cloud Storage Object"
+      }
+    ],
+    "risk_score": 78,
+    "severity": "High",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2023-11-14T09:00:00Z",
+    "updated_at": "2023-11-14T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2023-11-14T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "TmaxSoft internal Kibana instance",
+    "assigned_to": "Unassigned",
+    "priority": "P2 — High Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-027",
+    "title": "ICMR breach exposes data of 815 million Indian citizens",
+    "category": "Data Breach",
+    "system": "ICMR COVID-testing database",
+    "description": "Data on roughly 815 million Indian citizens was stolen from an ICMR COVID-testing database and offered for sale on the dark web. Exposed details included Aadhaar numbers, passport numbers, and home addresses.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1213",
+        "name": "Data from Information Repositories"
+      }
+    ],
+    "risk_score": 93,
+    "severity": "Critical",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2023-10-09T09:00:00Z",
+    "updated_at": "2023-10-09T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2023-10-09T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "ICMR COVID-testing database",
+    "assigned_to": "Unassigned",
+    "priority": "P1 — Critical",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-028",
+    "title": "23andMe credential stuffing exposes up to 20 million profiles",
+    "category": "Credential Attack",
+    "system": "23andMe customer accounts",
+    "description": "Credential-stuffing attacks against 23andMe exposed data from up to 20 million profiles, including genetic ancestry data, with specific targeting of Ashkenazi Jewish users. The incident underscored risks of password reuse and weak authentication.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1110",
+        "name": "Brute Force"
+      }
+    ],
+    "risk_score": 78,
+    "severity": "High",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2023-10-06T09:00:00Z",
+    "updated_at": "2023-10-06T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2023-10-06T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "23andMe customer accounts",
+    "assigned_to": "Unassigned",
+    "priority": "P2 — High Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-029",
+    "title": "Palau government breach results in theft of 20,000 documents",
+    "category": "Data Breach",
+    "system": "Palau government document systems",
+    "description": "Palau's government reported the theft of more than 20,000 official documents shortly after finalizing a long-term economic and security agreement with the U.S. — the country's first large-scale compromise of government records.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1005",
+        "name": "Data from Local System"
+      }
+    ],
+    "risk_score": 78,
+    "severity": "High",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2024-06-14T09:00:00Z",
+    "updated_at": "2024-06-14T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2024-06-14T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Palau government document systems",
+    "assigned_to": "Unassigned",
+    "priority": "P2 — High Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-030",
+    "title": "Snowflake customer breaches hit AT&T, Ticketmaster and Santander",
+    "category": "Cloud Breach",
+    "system": "Snowflake customer tenants",
+    "description": "Attackers linked to Scattered Spider used compromised employee credentials to access over 100 Snowflake customer tenants, stealing billions of AT&T call records and personal data from Ticketmaster and Santander customers, with ransoms from $300,000 to $5 million.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "risk_score": 93,
+    "severity": "Critical",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2024-05-30T09:00:00Z",
+    "updated_at": "2024-05-30T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2024-05-30T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Snowflake customer tenants",
+    "assigned_to": "Unassigned",
+    "priority": "P1 — Critical",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-031",
+    "title": "UK Ministry of Defence payroll breach affects 270,000 personnel",
+    "category": "Supply Chain Attack",
+    "system": "UK MoD third-party payroll system",
+    "description": "A cyberattack on a third-party payroll contractor exposed names, bank details, and some home addresses of around 270,000 current and former UK military personnel, highlighting serious supply-chain security risks.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1195",
+        "name": "Supply Chain Compromise"
+      }
+    ],
+    "risk_score": 93,
+    "severity": "Critical",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2024-05-07T09:00:00Z",
+    "updated_at": "2024-05-07T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2024-05-07T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "UK MoD third-party payroll system",
+    "assigned_to": "Unassigned",
+    "priority": "P1 — Critical",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-032",
+    "title": "The North Face credential stuffing exposes 3,000 customer accounts",
+    "category": "Credential Attack",
+    "system": "The North Face e-commerce accounts",
+    "description": "A credential-stuffing attack against The North Face exposed nearly 3,000 customer accounts including names, addresses, and purchase history. The activity was linked to the Scattered Spider cybercrime group.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1110",
+        "name": "Brute Force"
+      }
+    ],
+    "risk_score": 58,
+    "severity": "Medium",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2025-06-03T09:00:00Z",
+    "updated_at": "2025-06-03T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2025-06-03T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "The North Face e-commerce accounts",
+    "assigned_to": "Unassigned",
+    "priority": "P3 — Medium Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-033",
+    "title": "Cartier discloses customer data breach linked to Scattered Spider",
+    "category": "Data Breach",
+    "system": "Cartier customer database",
+    "description": "Luxury brand Cartier disclosed a breach in which attackers accessed limited customer information. The company said financial data was not affected; the activity was associated with Scattered Spider.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1213",
+        "name": "Data from Information Repositories"
+      }
+    ],
+    "risk_score": 58,
+    "severity": "Medium",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2025-06-03T09:00:00Z",
+    "updated_at": "2025-06-03T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2025-06-03T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Cartier customer database",
+    "assigned_to": "Unassigned",
+    "priority": "P3 — Medium Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-034",
+    "title": "Illinois and Texas state agency accounts abused to steal records",
+    "category": "Data Breach",
+    "system": "TxDOT crash report portal and Illinois HFS mailboxes",
+    "description": "Hackers compromised a TxDOT account and downloaded nearly 300,000 crash reports containing personal and licensing data, while a phishing campaign against Illinois Health and Family Services employees exposed sensitive data on 933 individuals.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "risk_score": 78,
+    "severity": "High",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2025-06-12T09:00:00Z",
+    "updated_at": "2025-06-12T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2025-06-12T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "TxDOT crash report portal and Illinois HFS mailboxes",
+    "assigned_to": "Unassigned",
+    "priority": "P2 — High Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-035",
+    "title": "Zoomcar breach affects 8.4 million users",
+    "category": "Data Breach",
+    "system": "Zoomcar customer platform",
+    "description": "Indian car-sharing company Zoomcar reported a breach affecting nearly 8.4 million users, exposing names, contact details, addresses, and vehicle registration numbers. No financial data was accessed.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1213",
+        "name": "Data from Information Repositories"
+      }
+    ],
+    "risk_score": 78,
+    "severity": "High",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2025-06-16T09:00:00Z",
+    "updated_at": "2025-06-16T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2025-06-16T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Zoomcar customer platform",
+    "assigned_to": "Unassigned",
+    "priority": "P2 — High Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-036",
+    "title": "Episource breach exposes medical data of 5.4 million individuals",
+    "category": "Healthcare Breach",
+    "system": "Episource healthcare SaaS systems",
+    "description": "Healthcare technology firm Episource suffered a breach exposing sensitive personal and medical data of over 5.4 million individuals, including social security numbers, insurance details, and medical records.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1213",
+        "name": "Data from Information Repositories"
+      }
+    ],
+    "risk_score": 93,
+    "severity": "Critical",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2025-06-06T09:00:00Z",
+    "updated_at": "2025-06-06T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2025-06-06T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Episource healthcare SaaS systems",
+    "assigned_to": "Unassigned",
+    "priority": "P1 — Critical",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  },
+  {
+    "id": "INC-GLOBAL-037",
+    "title": "Scania insurance claims portal breached with stolen credentials",
+    "category": "Data Breach",
+    "system": "Scania insurance claims portal",
+    "description": "Truck manufacturer Scania confirmed its insurance claims portal was breached using stolen third-party credentials. Thousands of claim documents were stolen and offered for sale on the dark web as part of an extortion attempt by an actor known as 'Hensi'.",
+    "iocs": [],
+    "similar_incidents": [],
+    "techniques": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "risk_score": 58,
+    "severity": "Medium",
+    "status": "Closed",
+    "reported_by": "CSIS Significant Cyber Incidents",
+    "created_at": "2025-06-24T09:00:00Z",
+    "updated_at": "2025-06-24T09:00:00Z",
+    "recommendations": [
+      "Validate exposure of the affected vendor, product, or technology across the estate.",
+      "Hunt for the reported TTPs in EDR and SIEM telemetry covering the incident window.",
+      "Review third-party and supply-chain access paths related to this incident.",
+      "Brief stakeholders and update the threat model with this actor's tradecraft."
+    ],
+    "timeline": [
+      {
+        "timestamp": "2025-06-24T09:00:00Z",
+        "action": "Incident published",
+        "actor": "Open-source intelligence",
+        "details": "Imported from curated CSIS / public breach reporting."
+      }
+    ],
+    "source": "CSIS Significant Cyber Incidents",
+    "reference_url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "affected_systems": "Scania insurance claims portal",
+    "assigned_to": "Unassigned",
+    "priority": "P3 — Medium Impact",
+    "confidentiality": "Public — open-source intelligence",
+    "known_ioc_count": 0
+  }
+]
